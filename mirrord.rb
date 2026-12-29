@@ -5,22 +5,22 @@ class Mirrord < Formula
   desc "Connect your local process and your cloud environment"
   homepage "https://mirrord.dev"
   license "MIT"
-  version "3.301.0"
+  version "3.301.1"
   version_scheme 1
 
   on_macos do
-    url "https://github.com/metalbear-co/mirrord/releases/download/3.301.0/mirrord_mac_universal.zip"
-    sha256 "09dbeba6504d037d634c36ddff1079aca7eff4d4cdb178fb1161a4a4b16f7dbb"
+    url "https://github.com/metalbear-co/mirrord/releases/download/3.301.1/mirrord_mac_universal.zip"
+    sha256 "9278c8bd365b6446605bc78d55aa8f191b2f7159d1f4d149cc89e3260ed7f985"
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/metalbear-co/mirrord/releases/download/3.301.0/mirrord_linux_aarch64.zip"
-      sha256 "a09d5ceabb1bce89d12bf22b4be069e07d8b8b416e86de947048b6bd5d041205"
+      url "https://github.com/metalbear-co/mirrord/releases/download/3.301.1/mirrord_linux_aarch64.zip"
+      sha256 "cb1918879143dc0a154db006adca804d5d32040c0697a612138c610c856aadd5"
     end
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/metalbear-co/mirrord/releases/download/3.301.0/mirrord_linux_x86_64.zip"
-      sha256 "c72a1855e2d6337d2f6287d0aa91a7eabebc6ac961a2a147a1b4cce3e8c7aa2a"
+      url "https://github.com/metalbear-co/mirrord/releases/download/3.301.1/mirrord_linux_x86_64.zip"
+      sha256 "25d16c14ad438be102c1f5e1e94268c744f6368c3baf875fa562198fb3339c35"
     end
   end
 
